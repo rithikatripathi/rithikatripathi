@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @rithikatripathi
 - 👀 I’m interested in everything 😂
-- 🌱 I’m currently learning btech
+- 🌱 I’m currently learning AI&ML
 - 💞️ I’m looking to collaborate on Google 
 - 📫 How to reach me Hyderabad
 - 😄 Pronouns: Chucklesome😅
